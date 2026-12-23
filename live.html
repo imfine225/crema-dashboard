@@ -16,7 +16,7 @@ html, body {
 }
 #stage {
   background: #fff;
-  padding: 10px 14px;
+  padding: 8px 12px;
   transform-origin: 0 0;
   display: flex;
   flex-direction: column;
@@ -26,13 +26,14 @@ html, body {
   justify-content: space-between;
   align-items: flex-end;
   border-bottom: 3px solid #000;
-  padding-bottom: 6px;
-  margin-bottom: 8px;
+  padding-bottom: 5px;
+  margin-bottom: 7px;
+  flex-shrink: 0;
 }
-.clock { font-size: 46px; font-weight: bold; line-height: 1; letter-spacing: -1px; }
-.date-wrap { margin-left: 14px; }
-.date { font-size: 18px; font-weight: bold; line-height: 1.2; }
-.upd { font-size: 11px; color: #555; }
+.clock { font-size: 42px; font-weight: bold; line-height: 1; letter-spacing: -1px; }
+.date-wrap { margin-left: 12px; }
+.date { font-size: 17px; font-weight: bold; line-height: 1.15; }
+.upd { font-size: 10px; color: #555; }
 .btns a {
   display: inline-block;
   border: 1px solid #000;
@@ -50,67 +51,124 @@ html, body {
   min-height: 0;
 }
 .left {
-  width: 47%;
-  padding-right: 10px;
+  width: 46%;
+  padding-right: 9px;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
 }
 .right {
-  width: 53%;
+  width: 54%;
   border-left: 2px solid #000;
-  padding-left: 10px;
+  padding-left: 9px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   overflow: hidden;
 }
 .w-box {
   display: flex;
   border: 2px solid #000;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 .w-cell {
   flex: 1;
   text-align: center;
-  padding: 8px 2px;
+  padding: 6px 2px;
   border-right: 1px solid #000;
 }
 .w-last { border-right: none; }
-.w-city { font-size: 14px; font-weight: bold; }
-.w-temp { font-size: 28px; font-weight: bold; line-height: 1.15; margin: 2px 0; }
-.w-desc { font-size: 12px; font-weight: bold; }
-.w-meta { font-size: 10px; margin-top: 2px; line-height: 1.25; }
+.w-city { font-size: 13px; font-weight: bold; }
+.w-temp { font-size: 26px; font-weight: bold; line-height: 1.1; margin: 1px 0; }
+.w-desc { font-size: 11px; font-weight: bold; }
+.w-meta { font-size: 10px; margin-top: 1px; }
 .cal-box {
   border: 2px solid #000;
-  padding: 6px 8px;
-  flex: 1;
+  padding: 4px 6px;
+  margin-bottom: 6px;
 }
 .cal-title {
-  text-align: center; font-size: 14px; font-weight: bold;
-  border-bottom: 1px solid #000; padding-bottom: 3px; margin-bottom: 4px;
+  text-align: center; font-size: 13px; font-weight: bold;
+  border-bottom: 1px solid #000; padding-bottom: 2px; margin-bottom: 2px;
 }
 .cal-table { width: 100%; border-collapse: collapse; text-align: center; }
-.cal-table th { font-size: 12px; border-bottom: 1px solid #000; padding: 3px 0; }
-.cal-table td { font-size: 14px; padding: 6px 0; }
+.cal-table th { font-size: 11px; border-bottom: 1px solid #000; padding: 2px 0; }
+.cal-table td { font-size: 12px; padding: 3.5px 0; }
 .cal-table td.wkend { font-weight: bold; }
 .cal-table td.today { background: #000; color: #fff; font-weight: bold; }
 .sec-title {
-  background: #000; color: #fff; font-size: 13px; font-weight: bold;
-  padding: 3px 7px; margin-bottom: 4px; margin-top: 4px;
+  background: #000; color: #fff; font-size: 12px; font-weight: bold;
+  padding: 2px 6px; margin-bottom: 0;
 }
-.sec-title:first-child { margin-top: 0; }
+.tmr-box {
+  display: flex;
+  border: 2px solid #000;
+  border-top: none;
+  margin-bottom: 6px;
+}
+.tmr-cell {
+  flex: 1;
+  text-align: center;
+  padding: 5px 2px;
+  border-right: 1px solid #000;
+}
+.tmr-top { font-size: 11px; }
+.tmr-sub { font-size: 10px; margin-top: 2px; }
+.dday-box {
+  border: 2px solid #000;
+  border-top: none;
+  padding: 2px 8px;
+}
+.dday-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  padding: 4px 0;
+  border-bottom: 1px dotted #888;
+}
+.dday-row:last-child { border-bottom: none; }
+.dday-row small { color: #444; font-size: 10px; }
+.news-wrap {
+  flex: 1;
+  overflow: hidden;
+}
 .news-item {
-  font-size: 13px; line-height: 1.3; padding: 4px 1px;
+  font-size: 12px; line-height: 1.28; padding: 3.5px 1px;
   border-bottom: 1px dotted #777;
 }
-.news-meta { font-size: 10px; color: #444; margin-top: 1px; padding-left: 14px; }
+.news-meta { font-size: 9.5px; color: #444; margin-top: 1px; padding-left: 13px; }
+.mkt-wrap {
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+.mkt-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  border: 2px solid #000;
+  border-top: none;
+}
+.mkt-cell {
+  text-align: center;
+  padding: 6px 2px;
+  border-right: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+.mkt-cell:nth-child(3n) { border-right: none; }
+.mkt-cell:nth-child(n+4) { border-bottom: none; }
+.mkt-lbl { font-size: 10px; color: #333; }
+.mkt-val { font-size: 14px; font-weight: bold; margin: 1px 0; }
+.mkt-pct { font-size: 10px; }
 </style>
 </head>
 <body>
 <div id="stage">
   <div class="header">
     <div style="display:flex;align-items:flex-end;">
-      <div class="clock" id="live-clock">23:52</div>
+      <div class="clock" id="live-clock">00:09</div>
       <div class="date-wrap">
-        <div class="upd">날씨·뉴스 갱신 23:52</div>
-        <div class="date" id="live-date">2026.12.23 수요일</div>
+        <div class="upd">갱신 00:09 &middot; 15분마다</div>
+        <div class="date" id="live-date">2026.12.24 목요일</div>
       </div>
     </div>
     <div class="btns">
@@ -122,10 +180,24 @@ html, body {
   </div>
   <div class="main">
     <div class="left">
-      <div class="w-box"><div class="w-cell"><div class="w-city">서울</div><div class="w-temp">4&deg;</div><div class="w-desc">대체로 맑음</div><div class="w-meta">1&deg; / 9&deg;<br>강수 6% &middot; 90%</div></div><div class="w-cell"><div class="w-city">제천</div><div class="w-temp">2&deg;</div><div class="w-desc">대체로 맑음</div><div class="w-meta">-4&deg; / 7&deg;<br>강수 0% &middot; 81%</div></div><div class="w-cell w-last"><div class="w-city">울산</div><div class="w-temp">3&deg;</div><div class="w-desc">맑음</div><div class="w-meta">-2&deg; / 8&deg;<br>강수 0% &middot; 73%</div></div></div>
-      <div class="cal-box"><div class="cal-title">2026년 12월</div><table class="cal-table"><tr><th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>2</td><td>3</td><td>4</td><td class="wkend">5</td></tr><tr><td class="wkend">6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td class="wkend">12</td></tr><tr><td class="wkend">13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td class="wkend">19</td></tr><tr><td class="wkend">20</td><td>21</td><td>22</td><td class="today">23</td><td>24</td><td>25</td><td class="wkend">26</td></tr><tr><td class="wkend">27</td><td>28</td><td>29</td><td>30</td><td>31</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+      <div>
+        <div class="w-box"><div class="w-cell"><div class="w-city">서울</div><div class="w-temp">4&deg;</div><div class="w-desc">대체로 맑음</div><div class="w-meta">-3&deg;/5&deg; &middot; 6%</div></div><div class="w-cell"><div class="w-city">제천</div><div class="w-temp">2&deg;</div><div class="w-desc">대체로 맑음</div><div class="w-meta">-3&deg;/6&deg; &middot; 0%</div></div><div class="w-cell w-last"><div class="w-city">울산</div><div class="w-temp">3&deg;</div><div class="w-desc">맑음</div><div class="w-meta">1&deg;/12&deg; &middot; 3%</div></div></div>
+        <div class="cal-box"><div class="cal-title">2026년 12월</div><table class="cal-table"><tr><th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>2</td><td>3</td><td>4</td><td class="wkend">5</td></tr><tr><td class="wkend">6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td class="wkend">12</td></tr><tr><td class="wkend">13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td class="wkend">19</td></tr><tr><td class="wkend">20</td><td>21</td><td>22</td><td>23</td><td class="today">24</td><td>25</td><td class="wkend">26</td></tr><tr><td class="wkend">27</td><td>28</td><td>29</td><td>30</td><td>31</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div>
+      </div>
+      <div>
+        <div class="sec-title">내일 날씨</div>
+        <div class="tmr-box"><div class="tmr-cell"><div class="tmr-top"><b>서울</b> 구름 조금</div><div class="tmr-sub">-10&deg; / 1&deg; &middot; 강수 2%</div></div><div class="tmr-cell"><div class="tmr-top"><b>제천</b> 흐림</div><div class="tmr-sub">-8&deg; / 3&deg; &middot; 강수 17%</div></div><div class="tmr-cell w-last"><div class="tmr-top"><b>울산</b> 이슬비</div><div class="tmr-sub">-2&deg; / 8&deg; &middot; 강수 88%</div></div></div>
+        <div class="sec-title">디데이 (D-Day)</div>
+        <div class="dday-box"><div class="dday-row"><span>크리스마스 <small>(12.25)</small></span><b>D-1</b></div><div class="dday-row"><span>새해 첫날 <small>(01.01)</small></span><b>D-8</b></div><div class="dday-row"><span>설날 <small>(02.07)</small></span><b>D-45</b></div></div>
+      </div>
     </div>
-    <div class="right"><div class="sec-title">속보</div><div class="news-item"><b>1.</b> 美민주, 트럼프 부패조사 빌드업…와일스 딸에 기록보존 요구<div class="news-meta">23:48</div></div><div class="news-item"><b>2.</b> 공정위, 쿠팡 &#x27;조사방해&#x27; 제재 착수…USB 자료 미제출 혐의<div class="news-meta">23:43</div></div><div class="news-item"><b>3.</b> 이라크, 유조선 피격 조사단 이란 파견 지시…&#x27;배후 우회 지목&#x27;<div class="news-meta">23:23</div></div><div class="sec-title">주요 이슈</div><div class="news-item"><b>1.</b> “민주주의는 그런것이 아닙니다”…‘5천 대학생’의 외침, 국회 앞 도착<div class="news-meta">동아일보 &middot; 21:49</div></div><div class="news-item"><b>2.</b> 조희대 탄핵 반대하는 이들에게 되묻는다 [왜냐면]<div class="news-meta">한겨레 &middot; 20:25</div></div><div class="news-item"><b>3.</b> 헌재, 재판소원 첫 인용... 대법 판결 무효화했다<div class="news-meta">조선일보 &middot; 17:50</div></div></div>
+    <div class="right">
+      <div class="news-wrap"><div class="sec-title">속보</div><div class="news-item"><b>1.</b> 뉴욕증시, PCE 소화하며 상승 출발<div class="news-meta">00:01</div></div><div class="news-item"><b>2.</b> [알림] 연합뉴스 콘텐츠 저작권 고지<div class="news-meta">00:00</div></div><div class="news-item"><b>3.</b> 튀르키예, 나토 동맹 루마니아에 군함·對드론 방공체계 수출<div class="news-meta">23:56</div></div><div class="sec-title">주요 이슈</div><div class="news-item"><b>1.</b> 국회 행진한 시작한 5천명 대학생·시민…“조희대 개인 옹호 아닌 삼권분립 문제”<div class="news-meta">한겨레 &middot; 20:59</div></div><div class="news-item"><b>2.</b> ‘집권당 오만’ 외치는 청년들, ‘탄핵 정당성’만 외치는 민주당…총궐기 전 만남도 불발<div class="news-meta">경향신문 &middot; 17:10</div></div><div class="news-item"><b>3.</b> ‘대단한 사람들’의 정권에 민심이 떠난다 [조형근의 낮은 목소리]<div class="news-meta">한겨레 &middot; 19:59</div></div></div>
+      <div class="mkt-wrap">
+        <div class="sec-title">환율 &middot; 증시 &middot; 금 &middot; 코인</div>
+        <div class="mkt-grid"><div class="mkt-cell"><div class="mkt-lbl">달러/원</div><div class="mkt-val">1,339.5원</div><div class="mkt-pct">▲0.60%</div></div><div class="mkt-cell"><div class="mkt-lbl">100엔/원</div><div class="mkt-val">825.3원</div><div class="mkt-pct">▲0.23%</div></div><div class="mkt-cell"><div class="mkt-lbl">코스피</div><div class="mkt-val">5,223.4</div><div class="mkt-pct">▼1.26%</div></div><div class="mkt-cell"><div class="mkt-lbl">나스닥</div><div class="mkt-val">24,848.9</div><div class="mkt-pct">▼0.67%</div></div><div class="mkt-cell"><div class="mkt-lbl">금 (oz)</div><div class="mkt-val">$3,595.8</div><div class="mkt-pct">▼0.32%</div></div><div class="mkt-cell"><div class="mkt-lbl">비트코인</div><div class="mkt-val">$46,592</div><div class="mkt-pct">▼2.90%</div></div></div>
+      </div>
+    </div>
   </div>
 </div>
 <script>
@@ -133,7 +205,6 @@ html, body {
   var days = ['일요일','월요일','화요일','수요일','목요일','금요일','토요일'];
   function pad(n) { return n < 10 ? '0' + n : '' + n; }
   function tick() {
-    // Android 4.2.2 구버전 타임존 오차 방지를 위해 UTC+9(한국 시간) 직접 계산
     var d = new Date(Date.now() + 9 * 3600 * 1000);
     var c = document.getElementById('live-clock');
     var dt = document.getElementById('live-date');
@@ -152,7 +223,6 @@ html, body {
     }
   }
   function softRefresh() {
-    // 전체화면이 풀리지 않도록 날씨·뉴스·달력만 백그라운드로 교체
     var xhr = new XMLHttpRequest();
     xhr.open('GET', 'live.html?t=' + Date.now(), true);
     xhr.onreadystatechange = function () {
