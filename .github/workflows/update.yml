@@ -27,7 +27,7 @@ jobs:
           pip install pillow
 
       - name: Generate dashboard images and HTML
-        run: python build.py
+        run: python build-2.py
 
       - name: Commit and push changes
         run: |
