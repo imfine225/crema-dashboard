@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html left.html pc.html dashboard_cw.png dashboard_ccw.png dashboard_land.png
+          git add index.html left.html pc.html live.html dashboard_cw.png dashboard_ccw.png dashboard_land.png
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
